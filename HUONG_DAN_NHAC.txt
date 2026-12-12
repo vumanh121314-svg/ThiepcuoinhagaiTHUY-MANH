@@ -1,0 +1,17 @@
+HƯỚNG DẪN THÊM NHẠC NỀN – THIỆP CƯỚI MẠNH & THỦY
+
+1. Chuẩn bị file MP3 hợp pháp mà bạn có quyền sử dụng, đặt tên chính xác:
+   beautiful-in-white.mp3
+
+2. Upload file beautiful-in-white.mp3 vào cùng thư mục gốc với index.html
+   trong GitHub repository (cùng cấp với app.py nếu dự án Streamlit dùng thư mục gốc).
+
+3. Commit changes trên GitHub. Streamlit Community Cloud sẽ tự khởi chạy lại ứng dụng.
+
+4. Khách mở thiệp và bấm nút "BẬT NHẠC NỀN" để phát.
+   Trình duyệt thường chặn tự phát nhạc khi chưa có thao tác của người dùng.
+
+LƯU Ý BẢN QUYỀN:
+Bộ mã nguồn chỉ tích hợp trình phát và không kèm bản ghi "Beautiful in White".
+Hãy sử dụng file nhạc bạn có quyền sử dụng hoặc được cấp phép. Không tải nhạc
+trái phép từ các nguồn không được phép.
