@@ -56,6 +56,10 @@ html = html.replace(
     "__WEDDING_PHOTO_6__",
     data_uri("hinh6.jpg")
 )
+html = html.replace(
+    "__WEDDING_PHOTO_7__",
+    data_uri("hinh7.jpg")
+)
 
 # Nhạc nền
 html = html.replace(
